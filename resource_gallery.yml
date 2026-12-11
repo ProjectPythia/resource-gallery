@@ -1595,3 +1595,20 @@
       - ecology
       - data science
       - remote sensing
+
+- title: 'Ireland beach litter monitoring: explore EMODnet records'
+  url: https://spreadsheettoapp.ai/case-studies/emodnet-beach-litter
+  description: |
+    Reproduce a 2023 Irish beach litter data extract with a short Python script and the archived EMODnet Chemistry ERDDAP CSV. The example shows how to remove the units row, check unique survey and category pairs, and preserve recorded zeros and missing survey lengths. The interactive tables and filtered CSV exports let learners compare 2,304 category records with the 18 surveys that produced them.
+  authors:
+  - name: Zuch Huang
+    affiliation: Spreadsheet to App
+  tags:
+    packages:
+    - pure python
+    formats:
+    - tutorial
+    domains:
+    - oceanography
+    - environmental science
+    - data science
